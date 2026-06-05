@@ -1,0 +1,352 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    padding: 20px;
+    background: transparent;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+
+}
+
+header img{
+    height: 30px;
+    width: 50px;
+}
+
+header ul{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    margin-left: 500px;
+    font-weight: 600;
+    font-size: 20px;
+}
+header ul a{
+    text-decoration: none;
+    color: white;
+}
+header ul a:hover{
+    color: black;
+}
+header ul li:hover{
+    color: black
+
+}
+
+header button{
+    margin-left: 300px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: red;
+    color: white;
+    border-style: none;
+}
+.top{
+    background-image: url(head4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+    color: white;
+}
+#firstsection{
+    padding-top: 100px;
+    
+}
+#section1{
+     font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    padding-left: 200px;
+}
+#p1{
+   padding-left: 200px; 
+   font-weight: 400;
+}
+
+#firstsection p{
+    padding-top: 20px;
+}
+#frontbutton button{
+    margin-top: 60px;
+    padding: 10px;
+    border-color: white;
+    color: white;
+    font-weight: 500;
+}
+.button1{
+    margin-left: 200px;
+    background-color: red;
+}
+.button2{
+    background-color: transparent;
+    
+}
+button:hover{
+    background-color: grey;
+}
+#button4:hover{
+    background-color: grey;
+}
+.second{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 30px;
+    position: relative;
+
+}
+#nav1{
+    text-align: center;
+    display: flex;
+    gap: 100px;
+    position: absolute;
+    top: -10vh;
+    
+}
+.card{
+    width: 20vw;
+    box-shadow: 0 0 1px black;
+    padding: 50px 10px;
+    background-color: white;
+    border-radius: 13px;
+
+
+}
+.bx-star{
+    font-size: 30px;
+    color: yellowgreen;
+}
+.bx-buildings{
+    font-size: 30px;
+    color: blueviolet;
+}
+.bx-swim{
+     font-size: 30px;
+    color: blueviolet;
+}
+.art1{
+    display: flex;
+    margin-top: 100px;
+    padding-left: 200px;
+    gap: 46vw;
+
+}
+.art1 button{
+    padding: 5px;
+    background-color: transparent;
+    border-color: rgba(154, 149, 149, 0.285);
+}
+.art1 button:hover{
+    color: grey;
+    opacity: 0.7;
+}
+#third nav{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+
+}
+.card2{
+    box-shadow: 0 0 1px black;
+}
+.card2 img{
+    width: 540px;
+    height: 300px;
+}
+.card2 img:hover{
+    color: grey;
+    opacity: 0.7;
+}
+.card2:hover{
+    color: grey;
+}
+.card2 h3{
+    line-height: 30px;
+}
+#button4{
+    background-color: red;
+    margin-left: 665px;
+    padding: 10px 25px;
+    color: white;
+    border: 0;
+    font-weight: 600;
+    margin-top: 30px;
+}
+.fourth{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 70px;
+}
+#fourth article  img{
+    width: 200px;
+    height: 150px;
+}
+.img4:hover{
+    color: grey;
+    opacity: 0.7;
+}
+.fourth article h2{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+
+}
+.fourth article button{
+    background-color: red;
+    padding: 10px 15px;
+    color: white;
+    font-weight: 700;
+    border: none;
+    margin-top: 40px;
+}
+.fourth article button:hover{
+    background-color: gray;
+}
+.art4{
+    margin-top: -50px;
+    padding: 10px;
+}
+#fourth div{
+    margin-left: 64%;
+}
+.last{
+    display: flex;
+    gap: 100px;
+    margin-left: 13%;
+    padding-bottom: 70px;
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+}
+.bx-location-plus{
+    font-size: 40px;
+    
+}
+.bx-shield{
+     font-size: 40px;
+}
+.bx-bulb{
+    font-size: 40px;
+}
+#lineheight{
+    line-height: 25px;
+}
+footer{
+    background-color: #07133b;
+    color: white;
+}
+footer:hover{
+    background-color: grey;
+}
+#lastpart{
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    padding: 40px;
+
+}
+#english{
+    padding: 10px;
+    background-color: transparent;
+    color: white;
+    margin-top: 10px;
+}
+.last1{
+    padding-bottom: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+#last2{
+    padding-bottom: 15px;
+    
+}
+.last2 ul{
+     list-style: none;
+
+}
+.last2 li{
+    gap: 30px;
+    margin-bottom: 5px;
+}
+.last3{
+    padding-bottom: 15px;
+}
+.map{
+    margin-top: 8px;
+    
+}
+.map a{
+    text-decoration: none;
+    color: green;
+}
+#last4 ul{
+    list-style: none;
+}
+#last4 li{
+    margin-bottom: 10px;
+}
+.last4{
+    padding-bottom: 15px;
+}
+.bx-phone-call{
+    margin-right: 5px;
+    font-size: 23px;
+    color: green;
+}
+.bx-envelope{
+    margin-right: 5px;
+    font-size: 23px;
+    color: green;
+}
+.bx-network-chart{
+     margin-right: 5px;
+    font-size: 23px;
+    color: green;
+}
+.bxl-facebook-circle{
+    margin-right: 3px;
+    font-size: 20px;
+}
+.bxl-twitter{
+    margin-right: 3px;
+    font-size: 20px;
+}
+.bxl-instagram{
+     margin-right: 3px;
+    font-size: 20px;
+}
+.bxl-tiktok{
+     margin-right: 3px;
+    font-size: 20px;
+}
+.lastdiv{
+    text-align: center;
+    font-weight: 600;
+    font-size: 20px;
+    padding: 40px;
+}
+.lastp{
+    text-align: center;
+
+}
+.lastp a{
+   text-decoration: none;
+    color: green;
+}
+#line{
+    display: block;
+    width: 80vw;
+    height: 1px;
+    background-color: white;
+    margin-left: 10vw;
+    margin-bottom: 5vh;
+}
